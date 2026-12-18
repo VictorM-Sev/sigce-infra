@@ -3,4 +3,7 @@
 !.env.example
 *.log
 .DS_Store
+<<<<<<< HEAD
 Thumbs.db
+=======
+>>>>>>> correction
